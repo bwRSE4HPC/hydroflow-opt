@@ -59,7 +59,7 @@ tests = [
 hydroflow-opt = "hydroflow_opt.cli:main"
 
 [project.urls]
-repository = "https://github.com/thomasisensee/hydroflow-opt"
+repository = "https://github.com/bwrse4hpc/hydroflow-opt"
 documentation = "https://hydroflow-opt.readthedocs.io"
 
 [tool.hatch.build.targets.wheel]

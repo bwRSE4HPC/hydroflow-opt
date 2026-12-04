@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you want to cite this software, you can do so using the metadata from this file."
-title: flow-opt
+title: hydroflow-opt
 abstract: "Orchestration of flow-based optimization algorithms for efficient and scalable optimization."
 authors:
   - family-names: Isensee
@@ -10,4 +10,4 @@ authors:
 version: "0.1.0"
 date-released: "2026-06-18"
 license: MIT
-repository-code: "https://github.com/thomasisensee/flow-opt"
+repository-code: "https://github.com/bwrse4hpc/hydroflow-opt"
